@@ -13,6 +13,13 @@ operations, where the data is noisy and the answers need to be right.
 
 #### Featured projects
 
+**[noc-alarm-service](https://github.com/nikhil2sharma/noc-alarm-service)**
+A FastAPI service for NOC alarms and KPIs with an MCP server, so Claude can read
+alarms and **propose** actions but never execute them: a NOC engineer approves each
+proposal, and nobody can approve their own (four-eyes rule). JWT roles, soft delete,
+health probes, correlation IDs; p95 ≈ 13 ms measured locally.
+`FastAPI` `JWT` `SQLAlchemy` `Postgres` `MCP` `Docker` `pytest`
+
 **[telecom-noc-agent](https://github.com/nikhil2sharma/telecom-noc-agent)**
 A NOC assistant for a 4G EPC core. Network KPIs are exposed to Claude as MCP tools,
 so it can run health checks and write a root-cause analysis (for example, tracing a
@@ -39,7 +46,7 @@ from top to bottom.
 
 - **AI / LLM:** Claude Agent SDK, Anthropic API, MCP (Model Context Protocol), tool-calling agents, prompt engineering
 - **ML:** scikit-learn, pandas, NumPy, Jupyter
-- **Backend:** Python, FastAPI, REST APIs, Django
+- **Backend:** Python, FastAPI, REST APIs, JWT auth, SQLAlchemy, Postgres, Django
 - **DevOps:** Docker, GitHub Actions, Git, Linux, uv
 - **Domain:** Telecom 4G EPC / 5G core, network operations (NOC)
 
