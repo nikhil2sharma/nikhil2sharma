@@ -1,13 +1,11 @@
 ### Hi, I'm Nikhil Sharma
 
-**AI Agent Engineer · Telecom Core (4G/5G) · LLM Automation**
+**Telecom Core Network Architect · AI Agents for Network Operations**
 
 I build AI agents that do real operational work: they call tools, read live data
 and explain what they found, instead of guessing. My background is in telecom core
 networks (4G EPC / 5G core), so a lot of what I build is aimed at network
 operations, where the data is noisy and the answers need to be right.
-
-**Open to full-time AI agent and LLM engineering roles.**
 
 ---
 
