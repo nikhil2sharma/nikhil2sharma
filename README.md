@@ -7,7 +7,7 @@ and explain what they found, instead of guessing. My background is in telecom co
 networks (4G EPC / 5G core), so a lot of what I build is aimed at network
 operations, where the data is noisy and the answers need to be right.
 
-**Open to freelance projects, consulting and full-time AI engineering roles.**
+**Open to full-time AI agent and LLM engineering roles.**
 
 ---
 
@@ -44,7 +44,7 @@ from top to bottom.
 
 #### Tech stack
 
-- **AI / LLM:** Claude Agent SDK, Anthropic API, MCP (Model Context Protocol), tool-calling agents, prompt engineering
+- **AI / LLM:** Claude Agent SDK, Anthropic API, LangGraph, LangChain, MCP (Model Context Protocol), tool-calling agents, prompt engineering
 - **ML:** scikit-learn, pandas, NumPy, Jupyter
 - **Backend:** Python, FastAPI, REST APIs, JWT auth, SQLAlchemy, Postgres, Django
 - **DevOps:** Docker, GitHub Actions, Git, Linux, uv
@@ -52,10 +52,10 @@ from top to bottom.
 
 ---
 
-#### What I can help with
+#### What I work on
 
-- Custom AI agents and LLM integrations connected to your own tools and data
-- Network-operations automation for telecom and ISP teams
+- AI agents and LLM integrations connected to real tools and data
+- Network-operations automation for telecom teams
 - ML models packaged as tested, deployable APIs
 
 **Contact:** [nikhil.sharma001@gmail.com](mailto:nikhil.sharma001@gmail.com)
