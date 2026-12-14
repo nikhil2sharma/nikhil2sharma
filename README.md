@@ -11,12 +11,12 @@ operations, where the data is noisy and the answers need to be right.
 
 #### Featured projects
 
-**[noc-alarm-service](https://github.com/nikhil2sharma/noc-alarm-service)**
-A FastAPI service for NOC alarms and KPIs with an MCP server, so Claude can read
-alarms and **propose** actions but never execute them: a NOC engineer approves each
-proposal, and nobody can approve their own (four-eyes rule). JWT roles, soft delete,
-health probes, correlation IDs; p95 ≈ 13 ms measured locally.
-`FastAPI` `JWT` `SQLAlchemy` `Postgres` `MCP` `Docker` `pytest`
+**[Telecom-AI-NOC-Copilot](https://github.com/nikhil2sharma/Telecom-AI-NOC-Copilot)**
+Alarm management API for a NOC with an MCP interface for AI agents. The agent can
+read alarms and KPIs and **propose** actions, but never execute them: a NOC engineer
+approves each proposal, and nobody can approve their own (four-eyes rule). Versioned
+REST API, JWT roles, soft delete, health probes, correlation IDs, synthetic lab data only.
+`FastAPI` `JWT` `SQLAlchemy` `Postgres` `MCP` `Docker` `pytest` `GitHub Actions`
 
 **[telecom-noc-agent](https://github.com/nikhil2sharma/telecom-noc-agent)**
 A NOC assistant for a 4G EPC core. Network KPIs are exposed to Claude as MCP tools,
