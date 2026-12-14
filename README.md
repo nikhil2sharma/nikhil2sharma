@@ -1,6 +1,6 @@
 ### Hi, I'm Nikhil Sharma
 
-**Telecom Core Network Engineer · AI Agents for Network Operations**
+**Lead Engineer · AI Agents & MCP for Telecom Networks · 19 yrs 4G/5G Core**
 
 I build AI agents that do real operational work: they call tools, read live data
 and explain what they found, instead of guessing. My background is in telecom core
