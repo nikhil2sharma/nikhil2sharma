@@ -14,9 +14,10 @@ operations, where the data is noisy and the answers need to be right.
 **[Telecom-AI-NOC-Copilot](https://github.com/nikhil2sharma/Telecom-AI-NOC-Copilot)**
 Alarm management API for a NOC with an MCP interface for AI agents. The agent can
 read alarms and KPIs and **propose** actions, but never execute them: a NOC engineer
-approves each proposal, and nobody can approve their own (four-eyes rule). Versioned
-REST API, JWT roles, soft delete, health probes, correlation IDs, synthetic lab data only.
-`FastAPI` `JWT` `SQLAlchemy` `Postgres` `MCP` `Docker` `pytest` `GitHub Actions`
+approves each proposal, and nobody can approve their own (four-eyes rule). A LangGraph
+triage workflow checks open alarms against node KPIs and files proposals with the evidence.
+Versioned REST API, JWT roles, soft delete, health probes, correlation IDs, synthetic lab data only.
+`FastAPI` `LangGraph` `JWT` `SQLAlchemy` `Postgres` `MCP` `Docker` `pytest` `GitHub Actions`
 
 **[telecom-noc-agent](https://github.com/nikhil2sharma/telecom-noc-agent)**
 A NOC assistant for a 4G EPC core. Network KPIs are exposed to Claude as MCP tools,
